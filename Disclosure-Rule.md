@@ -1,6 +1,12 @@
-# Disclosure Rule
+Table of Contents for Disclosure Rule
 
-## Legal Notices
+[Legal Notices](https://github.com/HumanDynamics/FIPS/wiki/Disclosure-Rule#legal-notices)
+[Section Definitions](https://github.com/HumanDynamics/FIPS/wiki/Disclosure-Rule#section-1--definitions)
+[Section 2.  The Disclosure Rule](https://github.com/HumanDynamics/FIPS/wiki/Disclosure-Rule#section-2--the-disclosure-rule)
+[Section 3.  Preemption](https://github.com/HumanDynamics/FIPS/wiki/Disclosure-Rule#section-3--preemption)
+[Section 4.  Enforcement ](https://github.com/HumanDynamics/FIPS/wiki/Disclosure-Rule#section-4--enforcement)
+
+# Legal Notices
 
 **Intellectual Property:** Massachusetts Institute of Technology, © 2013. Massachusetts Institute of Technology licenses distribution and re-use of this material under Creative Commons Attribution-ShareAlike 3.0 Unported License: http://creativecommons.org/licenses/by-sa/3.0/deed.en_US, provided the text of legal notices including attributions, disclaimers and document information are unchanged and conspicuously displayed on each copy or derivative works.
 
