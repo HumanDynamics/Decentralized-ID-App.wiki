@@ -2,7 +2,7 @@ Table of Contents for Disclosure Rule
 
 [Legal Notices](https://github.com/HumanDynamics/FIPS/wiki/Disclosure-Rule#legal-notices)
 
-[Section Definitions](https://github.com/HumanDynamics/FIPS/wiki/Disclosure-Rule#section-1--definitions)
+[Section 1. Definitions](https://github.com/HumanDynamics/FIPS/wiki/Disclosure-Rule#section-1--definitions)
 
 [Section 2.  The Disclosure Rule](https://github.com/HumanDynamics/FIPS/wiki/Disclosure-Rule#section-2--the-disclosure-rule)
 
