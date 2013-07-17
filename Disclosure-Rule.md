@@ -1,9 +1,13 @@
 Table of Contents for Disclosure Rule
 
 [Legal Notices](https://github.com/HumanDynamics/FIPS/wiki/Disclosure-Rule#legal-notices)
+
 [Section Definitions](https://github.com/HumanDynamics/FIPS/wiki/Disclosure-Rule#section-1--definitions)
+
 [Section 2.  The Disclosure Rule](https://github.com/HumanDynamics/FIPS/wiki/Disclosure-Rule#section-2--the-disclosure-rule)
+
 [Section 3.  Preemption](https://github.com/HumanDynamics/FIPS/wiki/Disclosure-Rule#section-3--preemption)
+
 [Section 4.  Enforcement ](https://github.com/HumanDynamics/FIPS/wiki/Disclosure-Rule#section-4--enforcement)
 
 # Legal Notices
