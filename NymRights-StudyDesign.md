@@ -1,42 +1,12 @@
 Draft Wiki Page Related to Nym-Friendly Identity Policy
 
-Notes: http://piratepad.net/Nk7BLjokVa
-
-Answers to questions:
-
- How can we set up the system so people can agree to and/or see the names policy?
-
-We can have a prominent link to the policy from 1) the informed consent opt in for participants, 2) the page of the Omnividual site that stands for the IdP Nymp Frieindly service and 3) at the header/footer in consplicuous fashion of every touch-point between the account useusers and external parties (eg can it pop up during the OAuth 2 handshake?  can it be embeddedded at the bottom of every email?  can it be touted at all key junctions?) 
-
- How do we enable new accounts? Maybe we could set up a web facing page on omnividual.com where people can  sign up?
-
-This question will be ansered by developing the "intake" or "signup" or "participation" process for resarch participants to join the study .... it must be all electronic and shoudl include a key moment of "informed consent".   Open questions are 
-
-1. How many account holders do we need at mim, wish ideally, can possibly support at max?
-2. How and WHEN do we create the list of invitees and final participant roster?
-3. It takes some set up time, 
- What  happens if someone does get suspended? Do we need to make them  agree  to fight any issues Google brings up? Also, do we need to  explicitly  get their permission for emails/etc regarding a suspension  appeal made  public?
-See ln 31 of the other pad  (summary: the point of this study is not to do advocacy but rather to study and learn what is happening and to diocument and analyze it.  And the mechanism is to have "refereals to advocacy groups if people are unduly suspended and wish to take further action.  However, it is not anticipated that anything like that will happen, because this study design has been deliberately and carefully crafted so as to fall well within the stated policy parameters applicable to Google Business Apps accounts, as confirmed during the study inception point by Erich Sachs, of Google, when asked directly about whether this approach of providing nym account to google biz apps account users for this MIT research was in compliance with their policies.  In fact his main concern was simply that the business case of spending $5/user was not a savvy financial approach.  See ref to other doc for proposed obligations to report relevant happening - in particular suspension due to nym (that is dead center what we want to know about - then discover why and the policy and tech implications to be ebaluated for this research). 
- Do  we want to set explicit timelines for how long we'll let Google  wait  before we pursue a second attempt at appeal? Maybe we could appeal   internally, and then in a week if we've heard nothing, make it public?
-Done: This is a responsibility of the advocacy part (NymRights), however any procedures we craft out will be made public and contributed to the results of the study.
- I  assume we'll be changing the nym policy over time. Aside from  letting  someone agree to the most recent commit, how can we manage users   agreeing to an older version? Maybe we could just release updates to   the policy on a semi-monthly basis, and allow users to leave the  service  if they want to?
-
-Done: Don't want it to ruin the science if it changes too drastically. Maybe have a short test period (two months) and re-evaluate the study at the end. Should be mentioned in the consent form.
- Could  get reach out to a sponsor to fund X Google accounts for a  year? What  happens if someone has an account and wants to use it beyond  the year?  Or could we "hire" them for a "contract" period and allow them  to  "renew" their "contract" when the time runs out? Or are we going to   view them as customers? I'm not entirely clear on the Google Apps   relationship of business to user accounts.
-See Appendix 1 as current plan
- Do  we need to make it clear that because both MIT and Google are in  the  US, people are held to US laws? What happens if someone uses our   service and breaks the law in another country?  (these questions are Google centric, but I think it could follow for any company that does name based suspensions).  
-That is right
-    
-The applicable jurisdiction should be clear (ie in study informed consent context, it would be state of mass and an MIT standard form customized for this study and done online.. (in a way better way that we do). and this means also that for the intentionally European set of a) users and b) sites that users go to the jurisdiction would be explicitly EU and the applicable country in those cases (and we should be sure that is part of the study desigt)
-
-
 ====================
 Research Study  (V.0.0.1) 
 
 I. Introduction:
 
 Nym-friendly identity services are one of the core summer projects of  the eCitizen Research initiative of the Human Dynamics Group at the MIT  Media Lab.  This summer project aims to research and test business,  legal and technical dimensions of a postulated multi persona and nym  rights supportive identity service provider company.  The postulated  company is known as omnividual.com 
-A google business apps service has been provisioned to enable  accounts for use by participants in the research.  Use of an OpenID  Connect service is also being contemplated as well as use of industry  leading identity as a service federation providers.  
+A Google business apps service has been provisioned to enable  accounts for use by participants in the research.  Use of an OpenID  Connect service is also being contemplated as well as use of industry  leading identity as a service federation providers.  
 
 
 II. Study Design and Hypothesis
@@ -154,13 +124,13 @@ Section A. is Weekly Research Briefings (google hangout)
  -answer question
  - deal with stuff that comes up
  
- Budget for Study and Funding Plan:
+Budget for Study and Funding Plan:
  - Anticipated costs are: $200 for a two month study
  - Anticipated funding is: to seek benefecator (who could use credit card directly via google apps amin page to charge up acct) or if more fundng needed possibly to set up ID Commons account under NymRight WG if ready or if needed/helpfy could be under existing Legal Forum group and transferred to Nym Group asap.  
  
- Include "Straw Draft" Policy for Government Entities that Allow Nym Accounts
-  - Leverage the PublicEnterprise project and City of Boston and Kansas SoS NYDB items
-  - 
+Include "Straw Draft" Policy for Government Entities that Allow Nym Accounts
+ - Leverage the PublicEnterprise project and City of Boston and Kansas SoS NYDB items
+ - 
 
 
 ------------------------------------------------
@@ -171,7 +141,7 @@ Appendix 2. Sample Nym Policy Document and Related Re-Usable Assets
 
 Server config info
 
-Policty stuff
+Policy stuff
 
 Other stuff.
 
@@ -231,3 +201,33 @@ Duncan Friend (State of Kansas)
 .Mudge
 
 ========
+Further information:
+
+Notes: http://piratepad.net/Nk7BLjokVa
+
+Answers to questions:
+
+ How can we set up the system so people can agree to and/or see the names policy?
+
+We can have a prominent link to the policy from 1) the informed consent opt in for participants, 2) the page of the Omnividual site that stands for the IdP Nymp Frieindly service and 3) at the header/footer in consplicuous fashion of every touch-point between the account useusers and external parties (eg can it pop up during the OAuth 2 handshake?  can it be embeddedded at the bottom of every email?  can it be touted at all key junctions?) 
+
+ How do we enable new accounts? Maybe we could set up a web facing page on omnividual.com where people can  sign up?
+
+This question will be ansered by developing the "intake" or "signup" or "participation" process for resarch participants to join the study .... it must be all electronic and shoudl include a key moment of "informed consent".   Open questions are 
+
+1. How many account holders do we need at mim, wish ideally, can possibly support at max?
+2. How and WHEN do we create the list of invitees and final participant roster?
+3. It takes some set up time, 
+ What  happens if someone does get suspended? Do we need to make them  agree  to fight any issues Google brings up? Also, do we need to  explicitly  get their permission for emails/etc regarding a suspension  appeal made  public?
+See ln 31 of the other pad  (summary: the point of this study is not to do advocacy but rather to study and learn what is happening and to diocument and analyze it.  And the mechanism is to have "refereals to advocacy groups if people are unduly suspended and wish to take further action.  However, it is not anticipated that anything like that will happen, because this study design has been deliberately and carefully crafted so as to fall well within the stated policy parameters applicable to Google Business Apps accounts, as confirmed during the study inception point by Erich Sachs, of Google, when asked directly about whether this approach of providing nym account to google biz apps account users for this MIT research was in compliance with their policies.  In fact his main concern was simply that the business case of spending $5/user was not a savvy financial approach.  See ref to other doc for proposed obligations to report relevant happening - in particular suspension due to nym (that is dead center what we want to know about - then discover why and the policy and tech implications to be ebaluated for this research). 
+ Do  we want to set explicit timelines for how long we'll let Google  wait  before we pursue a second attempt at appeal? Maybe we could appeal   internally, and then in a week if we've heard nothing, make it public?
+Done: This is a responsibility of the advocacy part (NymRights), however any procedures we craft out will be made public and contributed to the results of the study.
+ I  assume we'll be changing the nym policy over time. Aside from  letting  someone agree to the most recent commit, how can we manage users   agreeing to an older version? Maybe we could just release updates to   the policy on a semi-monthly basis, and allow users to leave the  service  if they want to?
+
+Done: Don't want it to ruin the science if it changes too drastically. Maybe have a short test period (two months) and re-evaluate the study at the end. Should be mentioned in the consent form.
+ Could  get reach out to a sponsor to fund X Google accounts for a  year? What  happens if someone has an account and wants to use it beyond  the year?  Or could we "hire" them for a "contract" period and allow them  to  "renew" their "contract" when the time runs out? Or are we going to   view them as customers? I'm not entirely clear on the Google Apps   relationship of business to user accounts.
+See Appendix 1 as current plan
+ Do  we need to make it clear that because both MIT and Google are in  the  US, people are held to US laws? What happens if someone uses our   service and breaks the law in another country?  (these questions are Google centric, but I think it could follow for any company that does name based suspensions).  
+That is right
+    
+The applicable jurisdiction should be clear (ie in study informed consent context, it would be state of mass and an MIT standard form customized for this study and done online.. (in a way better way that we do). and this means also that for the intentionally European set of a) users and b) sites that users go to the jurisdiction would be explicitly EU and the applicable country in those cases (and we should be sure that is part of the study desigt)
