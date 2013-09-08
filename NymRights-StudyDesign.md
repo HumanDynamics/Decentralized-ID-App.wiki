@@ -232,3 +232,6 @@ See Appendix 1 as current plan
 That is right
     
 The applicable jurisdiction should be clear (ie in study informed consent context, it would be state of mass and an MIT standard form customized for this study and done online.. (in a way better way that we do). and this means also that for the intentionally European set of a) users and b) sites that users go to the jurisdiction would be explicitly EU and the applicable country in those cases (and we should be sure that is part of the study desigt)
+
+----
+Sent Updated Project Notes (corresponding to the content in the Edit Message update associated with this edit)
