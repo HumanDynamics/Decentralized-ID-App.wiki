@@ -149,16 +149,17 @@ Other stuff.
 
 Appendix 3. Partner Reference Implentations
 
-1. Collaboration cities and states called "PublicEnterprise" to create an open architecture for public sector entities that aligns business, legal and tech policies in a way that promoted and defends 1) individual identity rights, 2) individual personal data control and 3) Open Data / Big Data access and analytucs in cool ways.  
+1. Collaboration cities and states called "PublicEnterprise" to create an open architecture for public sector entities that aligns business, legal and tech policies in a way that promoted and defends 1) individual identity use, 2) user controlled protected data permissions and 3) Open Data / Big Data access and analytics in integrated and standard ways.  
 
-Use PublicEnterpriuse adjacent MIT research initiative as another field test of NymPolicy in a different environment - ie with Goivernment organizations as the policy makers for their own systems.  
+Can explore collaborating with the legal/policy aspect of PublicEnterpriuse as an adjacent MIT research initiative - perhaps as another field test of NymPolicy in a different environment - ie with Government organizations as the policy makers for their own systems and covering the situations when a government externally facing system can, should or must permit users to access an app, service, etc with a Nym or with use of an account issued by a Nyme-friendly IdP service
 
 a) Kansas
- Specifically the Kansas NYDB Policy: This the counter-balancing account system for users who with to remain anonymous or nymonomous .... this is counter-balancing an account system users would need to conduct certain types of transactons like (stuff when you need to show an id when doing a gov't transaction).  
+ Specifically the Kansas NYDB Approach is a good fit to open a door for feedback and potential collaboration: This the counter-balancing account system for users who wish to remain anonymous or "nymonomous" .... this is counter-balancing an account system expecting "CivicID" friendly accounts enabling users to conduct certain types of transactions for which authenticated identity attribute or legal name assertion or verification are required.
 
 b) City of Boston and Multi-Jurisdictional draft Open Gov Compact
- Also the City of Boston and partner cities that agree to the "Open Data Compact" for a generic policy clause in a multi-state and multi-city "MOU" 
-Specifically, it is envirioned that a clause regardign identity policy and use of externally issued identities that requires minumally consistent privacy, securityk interoperability and NYDB friendly policy in place and compliant systems in order to be eligible to join and enjoy the benefits of the open gov compact.  
+ Also the City of Boston and partner cities are participating in PublicEnterprise and part of this initiative include developing a draft "Open Government Compact" (or might be called "Open Data Compact") for a generic policy umbrella that governments can signup with to be part of an API-based network, enabling individuals, businesses, other governments etc to use the same account to log into common mobile apps, access regional or cross-boundary services (eg 311, business registration, developer networks, etc) acting like a flexible "MOU" 
+
+Specifically, it is envisioned that a clause regardign identity policy and use of externally issued identities that requires minimally consistent privacy, security interoperability and NYDB friendly policy in place and compliant systems in order to be eligible to join and enjoy the benefits of the open gov compact.  This City of Boston led effort could be a great fit to offer the draft Nym policy for this research Omnividual project and perhaps get good feedback and if successful have a fork that is fit for use by cities who which to reflect an identity policy allowing users for at least some interactions to use nyms.  
 
 
 
@@ -189,7 +190,7 @@ Thomas Hardhjono
 Iranian situation guy
 [ID3 crew - John Clippinger at top]
 Bryan Warner or someone from Mozilla Persona
-[Lawyer from VA who is all into this]
+Tim Reiniger of tim@futurelaw
 Someone from Milliways
 Josh Bails (MIT)
 David Alexander's Crew (MyDex folks)
