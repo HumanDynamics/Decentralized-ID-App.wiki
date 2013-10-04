@@ -17,3 +17,5 @@ If I were not part of this study, the name I am using would make me feel threate
 During the study, other people also in the study are using names that make me feel strange.
 
 During the study, other people not in the study are using names that make me feel strange.
+
+This study makes me think that online websites like Facebook and Google need to have "real names" policies to maintain quality.
