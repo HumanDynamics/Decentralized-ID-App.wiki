@@ -13,3 +13,7 @@ I feel more comfortable using this name because of the names other people in thi
 If I were not part of this study, the name I am using would make me feel protected.
 
 If I were not part of this study, the name I am using would make me feel threatened.
+
+During the study, other people also in the study are using names that make me feel strange.
+
+During the study, other people not in the study are using names that make me feel strange.
