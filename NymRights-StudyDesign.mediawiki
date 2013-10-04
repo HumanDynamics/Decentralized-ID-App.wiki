@@ -1,5 +1,4 @@
 Draft Wiki Page Related to Nym-Friendly Identity Policy
-
 ====================
 Research Study  (V.0.0.1) 
 
@@ -70,21 +69,23 @@ IV. Research Methods:
 V. Action Items 
 :A. Start with Draft Site and Policy and Plan and at start of Study Get Intiial Round of Feedback from Participants on relevant aspects (pose "intake" "day-one" questions to them) Get feedback.
 :B. Gather feedback on this document from recognized experts on use in situations involving government, cryptography, law enforcement, personal privacy
+::1. I'd like to chat more with Lee Tien and Nate Cardazzo at EFF. Both have expressed some interest in the study design.
 :C. Pose to participants same and new questions at end of study.
 :D. Document what further research we discovered is needed.
 
 --------------------------------------------
 Appendix 1. Research Plan:
 
-Section A. is Weekly Research Briefings (google hangout)
- - Get reports -- my thought here: why not create a short survey of questions regarding peoples experiences with the system? And have people revisit the survey every week or two so we can monitor changes.
- - answer question
- - deal with stuff that comes up
- 
-Budget for Study and Funding Plan:
- - Anticipated costs are: $200 for a two month study
- - Anticipated funding is: I have a funding source, need to check and see if they want to be credited or anonymous///to seek benefecator (who could use credit card directly via google apps amin page to charge up acct) or if more fundng needed possibly to set up ID Commons account under NymRight WG if ready or if needed/helpfy could be under existing Legal Forum group and transferred to Nym Group asap.  
- 
+I. Weekly Research Briefings (google hangout)
+:A. Get reports --  Why not create a short survey of questions regarding peoples experiences with the system? And have people revisit the survey every week or two so we can monitor changes.
+:B Answer any questions, see if there are ways we can improve the nym policy, etc
+:C Deal with stuff that comes up, whether it be small (forgot password) or big (got suspended)
+
+II. Budget for Study and Funding Plan:
+:A. Anticipated costs are: $200 for a two month study. 
+::1. If we can get funding beyond that, that would be awesome. I kind of like the "adopt a nym" idea, where benefactors can support people if they can't afford it.
+
+::2. Anticipated funding is: I have a funding source, need to check and see if they want to be credited or anonymous. Otherwise, I can foot the initial cost. We could also explore routing funds through ID Commons by way of the NymRights Working Group (ask Kaliya), or collaborate with other ID Commons working groups.
 Include "Straw Draft" Policy for Government Entities that Allow Nym Accounts
  - Leverage the PublicEnterprise project and City of Boston and Kansas SoS NYDB items
  - 
@@ -94,21 +95,19 @@ Include "Straw Draft" Policy for Government Entities that Allow Nym Accounts
 
 Appendix 2. Sample Nym Policy Document and Related Re-Usable Assets
 
-** GitHub Legal Triumph goes here...!
+The Nym policy in question: https://github.com/HumanDynamics/FIPS/blob/master/NymPolicy
+
+The survey we could work with to collect data: https://github.com/HumanDynamics/FIPS/wiki/NymRights-survey-questions
 
 Server config info
 
-Policy stuff
-
-Other stuff.
-
 ====
 
-Appendix 3. Partner Reference Implentations
+Appendix 3. Partner Reference Implementations
 
 1. Collaboration cities and states called "PublicEnterprise" to create an open architecture for public sector entities that aligns business, legal and tech policies in a way that promoted and defends 1) individual identity use, 2) user controlled protected data permissions and 3) Open Data / Big Data access and analytics in integrated and standard ways.  
 
-Can explore collaborating with the legal/policy aspect of PublicEnterpriuse as an adjacent MIT research initiative - perhaps as another field test of NymPolicy in a different environment - ie with Government organizations as the policy makers for their own systems and covering the situations when a government externally facing system can, should or must permit users to access an app, service, etc with a Nym or with use of an account issued by a Nyme-friendly IdP service
+Can explore collaborating with the legal/policy aspect of PublicEnterprise as an adjacent MIT research initiative - perhaps as another field test of NymPolicy in a different environment - ie with Government organizations as the policy makers for their own systems and covering the situations when a government externally facing system can, should or must permit users to access an app, service, etc with a Nym or with use of an account issued by a Nym-friendly IdP service
 
 a) Kansas
  Specifically the Kansas NYDB Approach is a good fit to open a door for feedback and potential collaboration: This the counter-balancing account system for users who wish to remain anonymous or "nymonomous" .... this is counter-balancing an account system expecting "CivicID" friendly accounts enabling users to conduct certain types of transactions for which authenticated identity attribute or legal name assertion or verification are required.
@@ -116,9 +115,7 @@ a) Kansas
 b) City of Boston and Multi-Jurisdictional draft Open Gov Compact
  Also the City of Boston and partner cities are participating in PublicEnterprise and part of this initiative include developing a draft "Open Government Compact" (or might be called "Open Data Compact") for a generic policy umbrella that governments can signup with to be part of an API-based network, enabling individuals, businesses, other governments etc to use the same account to log into common mobile apps, access regional or cross-boundary services (eg 311, business registration, developer networks, etc) acting like a flexible "MOU" 
 
-Specifically, it is envisioned that a clause regardign identity policy and use of externally issued identities that requires minimally consistent privacy, security interoperability and NYDB friendly policy in place and compliant systems in order to be eligible to join and enjoy the benefits of the open gov compact.  This City of Boston led effort could be a great fit to offer the draft Nym policy for this research Omnividual project and perhaps get good feedback and if successful have a fork that is fit for use by cities who which to reflect an identity policy allowing users for at least some interactions to use nyms.  
-
-
+Specifically, it is envisioned that a clause regarding identity policy and use of externally issued identities that requires minimally consistent privacy, security interoperability and NYDB friendly policy in place and compliant systems in order to be eligible to join and enjoy the benefits of the open gov compact.  This City of Boston led effort could be a great fit to offer the draft Nym policy for this research Omnividual project and perhaps get good feedback and if successful have a fork that is fit for use by cities who which to reflect an identity policy allowing users for at least some interactions to use nyms.  
 
 ==========
 
