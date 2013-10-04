@@ -77,14 +77,13 @@ V. Action Items
 Appendix 1. Research Plan:
 
 Section A. is Weekly Research Briefings (google hangout)
- -Get report
- - Give reports
- -answer question
+ - Get reports -- my thought here: why not create a short survey of questions regarding peoples experiences with the system? And have people revisit the survey every week or two so we can monitor changes.
+ - answer question
  - deal with stuff that comes up
  
 Budget for Study and Funding Plan:
  - Anticipated costs are: $200 for a two month study
- - Anticipated funding is: to seek benefecator (who could use credit card directly via google apps amin page to charge up acct) or if more fundng needed possibly to set up ID Commons account under NymRight WG if ready or if needed/helpfy could be under existing Legal Forum group and transferred to Nym Group asap.  
+ - Anticipated funding is: I have a funding source, need to check and see if they want to be credited or anonymous///to seek benefecator (who could use credit card directly via google apps amin page to charge up acct) or if more fundng needed possibly to set up ID Commons account under NymRight WG if ready or if needed/helpfy could be under existing Legal Forum group and transferred to Nym Group asap.  
  
 Include "Straw Draft" Policy for Government Entities that Allow Nym Accounts
  - Leverage the PublicEnterprise project and City of Boston and Kansas SoS NYDB items
