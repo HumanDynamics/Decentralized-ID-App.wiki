@@ -21,7 +21,7 @@ II. Study Design and Hypothesis<ref>Notes on II.A and II.B: What are we trying t
 
 :::a. Give IP rights of data to users: New Deal on Data (see II.A.1)
 :::b. Problems and prospects for individuals and organizations to use a Nym Friendly policy with lots of day-to-day interactions
-:::c. Users operating under Omnividual Nym friendly policy who use their accounts to do several specified functions: 	
+:::c. Users operating under Omnividual Nym friendly policy who use their accounts to do several specified functions<ref>Avoiding the phrase “active users” here because Google itself does not seem to define what makes a G+ user active.</ref>: 
 ::::i. Google Hangout
 ::::ii. Email 
 ::::iii. Login Accounts with social media sites and mobile apps
