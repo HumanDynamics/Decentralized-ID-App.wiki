@@ -5,115 +5,73 @@ Research Study  (V.0.0.1)
 
 I. Introduction:
 
-Nym-friendly identity services are one of the core summer projects of  the eCitizen Research initiative of the Human Dynamics Group at the MIT  Media Lab.  This summer project aims to research and test business,  legal and technical dimensions of a postulated multi persona and nym  rights supportive identity service provider company.  The postulated  company is known as omnividual.com 
-A Google business apps service has been provisioned to enable  accounts for use by participants in the research.  Use of an OpenID  Connect service is also being contemplated as well as use of industry  leading identity as a service federation providers.  
+Nym<ref>"Nym” is usually short for “pseudo-nym”</ref> -Friendly identity services are one of the core projects of the eCitizen Research initiative of the Human Dynamics Group at the MIT Media Lab. This project aims to research and test business, legal and technical dimensions of a postulated multi persona and nym rights supportive identity service provider company. The postulated company is known as omnividual.com. We have provisioned a Google business apps service to enable accounts for use by participants in the research. Use of an OpenID Connect service is also being contemplated as well as use of industry leading identity as a service federation provider. 
 
+II. Study Design and Hypothesis<ref>Notes on II.A and II.B: What are we trying to prove with these accounts? Hypothesis: People can use nyms for a wide variety of lawful commercial, and educational transactions, including some for which more than negligible value is at stake and the need to use so-called "legal names" is overblown and in fact against public policy and efficient, security and resilient systems.</ref>
 
-II. Study Design and Hypothesis
+:A. Overview of Study and Intended Results of Research
 
-A. Overview of Study and Intended Results of Research
+::1. Relevance to New Deal on Data (People Own Their Personal Data and Personal Identity is the Core Personal Data Asset)
+::2. Do original research and development to establish the reality of the current state of use of nyms and the existing policy and technical environment.
+::3. Create new knowledge and reference implementation of a tested Nym-Friendly Policy and demonstrable experience with suitable operational environments and transactional practices that support and reflect this aspect of personal data rights and expectations.
 
-1. Relevance to New Deal on Data (People Own Their Personal Data and Personal Identity is the Core Personal Data Asset)
+:B. Omnividual Reference Implementation Nym-Friendly Policy and IdP Service  
 
-2. Do Original research and development to establish the reality of the current state of use of nyms and the existing policy and technical environment.
+::1. Essential Elements of what is being tested for the Nym Policy
 
-3. Create new knowledge and reference implementation of a tested Nym-Friendly Policy and demonstrable experience with suitable operational environments and transactional practices that support and reflects this aspect of personal data rights and expectations.
+:::a. Give IP rights of data to users: New Deal on Data (see II.A.1)
+:::b. Problems and prospects for individuals and organizations to use a Nym Friendly policy with lots of day-to-day interactions
+:::c. Users operating under Omnividual Nym friendly policy who use their accounts to do several specified functions: 	
+::::i. Google Hangout
+::::ii. Email 
+::::iii. Login Accounts with social media sites and mobile apps
+::::iv. Attribution on posts via Google search results
 
-4. ;ajsdf;ldfjsh
+::2. Some higher value transactions:
+:::a. To inventory a range of every day interactions and transactions (most of which are totally not high value or anything) to benchmark and describe the state of affairs for nym friendly accounts "in the wild" (eg study participants are copying relevant policies, and noting their experiences, etc)
+:::b. To select a few relevant good demonstrations illustrating that use of a nym for a higher value or sensitive, etc transaction is valid, useful and beneficial. (e.g. Dazza signing his lease, Dazza selling his consulting and billing clients, etc, etc).
+:::c. The extent to which censorship is an issue in this context
+::::1. Does forcing “legal names” violate First Amendment freedom of expression and association?
+::::2. How does this play into larger topics such as Net neutrality?
+::::3. How do names factor into a “zoning” of the Internet into respective “Facebook”, “Google”, “Twitter” zones
 
-B Omnividual Reference Implementation Nym-Friendly Policy and IdP Service  
+:::d. Chronicle of the existing context of Nym policies and circumstances 
+::::1. Outreach to people who have been suspended. Suspended Nym-Rights Initiative http://nymrights.org/suspended/suspended-wall-of-fame/
+::::2. Exploration of the business legal and technical best practice approaches to lawful access requests and 4th amendment and other third party doctrine or privacy and security policy provisions (Outreach to ISP and App Developers and others (use the Dublin conference in Oct w/WEF to poll people) EG: Nick Merrill of https://www.calyxinstitute.org/ 
+::::3. Compare and Contrast the EU and US framework for these policies including in the context of data sharing rules for personal data (EU Privacy Directive and corresponding Safe Harbor) and European Court of Human Rights (also, consider ENISA), structure the study so that some users are subject to ECHR.
+:::::a. Safe harbor rules will apply to US companies that have opted into the safe harbor in order to ease data trade with EU organizations... (see: http://export.gov/about/index.asp) part of the research will be to have some account holders subject to the nym policy and some of the companies that account holders sign up to login with will also be subject to EU law (because we will ensure that some are)... in this way we can further explore the international dimensions and the role of the ECHR as well. )
 
-1. Essential Elements of what is being tested for the Nym Policy
+III. Organizing Inquiries for Field Survey
+:A. Trying to establish the current state of affairs for use of nym and policies and practices regarding use of nyms "out there"
+:B. Analyze the Terms and Conditions of Policies/ToS/Etc Account Users agree to along the way: determine the current practices by IdP's such as Google to notify users of subpoenas
+:C. Collect and analyze relevant clauses of policies for Omnividual.com upstream terms owed to Google and collected "out there" as part of field survey, with special reference to 3rd party doctrines. We can put the policies in a central place and document how services can demonstrate problematic aspects: how nyms are used, the policies that apply, and the experiences with policies that apply. This can tie back into II.D.1
+:D. Establish how open different companies might be to either changing their existing “names” policies or adopting one we develop.
 
-a). Give IP rights of data to users
-* New Deal on Data: 
-* 
+IV. Research Methods:
+:A. A group of direct research participants will be recruited and provisioned Nym-friends accounts to conduct a series of activities and gather direct research for this study.
+::1. Users must agree to terms of participation, which includes
+:::a. Perform at least the minimum number of actions within their account as defined in II.B
+:::b. Abide by our general nym policy in the event that conflicts or changes to the policy occur during the terms of the study
+:::c. Relinquish rights to their account upon the conclusion of the study, assuming no further plan for funding their account has been made, although they do get to keep any data they generated.
+:::d. Immediately report any issues with their account, such as being suspended for not using a “name-shaped” name, and share any correspondence with Google employees regarding the issues.
+:::e. Any other terms as outlined in our participation document [link]
 
-b). Problems and prospects for individuals and organizations to use a Nym friendly policy with 
+:B. Direct outreach to gather relevant examples and field research.
 
-i) Lots of day to day interactions
-* Users oiperating under Omnividual Nym friendly policy who use their accounts to do several specified functions (we need to name these - eg sign up for at least five account, and/or collab woth hangout, and/or etc)
+:C. Possibly tools like "focus groups" or in theory a "public briefing" sort of special end of active study (but before publishing results of research) point research weekly hangout or something.
 
-Try to do the following and see how it goes:
-* Google Hangout
-* Email 
-* Login Accounts with social media sites and mobile apps
+:D. Survey tools to further surface issues and options
+::1. Suspended Nym-Rights Initiative (intake example) http://nymrights.org/suspended/suspended-wall-of-fame/ 
+::2. ISP and App Developers and others (use the Dublin conference in Oct w/WEF to poll people) EG: Nick Merrill of https://www.calyxinstitute.org/ 
+::3. Any suggestions made by relevant groups, including IDESG
 
+:E. Recursive Approach to Using Research Cycles for Feedback and Experience in the field
 
-ii) Some higher value transactions.
-
-[Notes on 2.a and 2.b: Thesis questions: What are we trying to prove with these accounts?
-  Hypothesis: People can use nyms for a wide variety of lawful commercial, educational, etc transactions, inclding some transactions for which more than negligible value is at stake and the need to use so-called "legal names" is overblown and in fact against public policy and efficient, securire and resliliant systems.  
-  * To inventory a range of every day interactions and transactions (most of which are totally not high value or anything) to benchmark and describe the state of affairs for nym friendly accounts "in the wild" (eg study participants are copying relevant policies, and noting their experiences, etc)
-  * To select a few relevant good demonstrations illustrating that use of a nym for a higher value or sensitive, etc transaction is valid, useful and beneficial.  (e.g. dazza signing his lease, dazza selling his consulting and billing clients, etc, etc).  ]
-
-c) The extent to which censorship is an issue in this context
-(Policy exploration of "right to not be censored" in part....
-* zoning is a possible metaphore... 
-* this is an example of an issue (censorship and identity freedom of identity expression) that we should be compiling as we go as part of the study (see B.1)  
-
-d) Chronicle of the existing context of Nym policies and circumstances 
- (Outreach to people who have been suspended)  Suspended Nym-Rights Initiative (intake example) http://nymrights.org/suspended/suspended-wall-of-fame/
-
-e) Exploration of the business legal and technical best practice approaches to lawful access requests and 4th amendment and other third party docrine or privacy and security policy provisions 
-(Outreach to ISP and App Developers and others (use the Dublin conference in Oct w/WEF to poll people)  EG: Nick Merrill of   https://www.calyxinstitute.org/ 
-
-f) Compare and Contrast the EU and US framework for these policies including in tne context of data sharing rules for personal data (EU Privacy Directive and corresponding Safe Harbor) and European Court of Human Rights (also, consider ENISA), structure the study so that some users are subject to ECHR.  
-( safe harbor rules will apply to US companies that have opted into the safe harbor in order to ease data trade with EU organizations... (see: http://export.gov/about/index.asp).  part of the research will be to have some account holders subject to the nym policy and some of the companies that account holders sign up to login with will also be subject to EU law (because we will enure that some are)... in this way we can furthe explore the international dimensions and the role of the ECHR as well.  )
-
-2. Organizing Inquiries for Field Survey
-
-(Trying to establish the current state of affairs for use of nyme and policies and practices regarding use of nymes "out there")
-
-
-Analyze the Terms and Conditions of Policies/ToS/Etc Account Users agree to along teh way: 
-   determine the current practices by IdP's such as google to notify users of subpoenas
-
-Collect and analyze relevant clauses of policies for a) OmniVidual upstrream terms owed to google and b) collected "out there" as part of field survey, with special reference to 3rd party doctrines. we can put the policies in a central place and document how services can demonstrate problematic aspects.  
-
-
-
-        
-a) How Nyms are uses
-
-b The Policies that apply
-
-c) The experiences with policies that apply
-
-d) etc...
-
-
-----------------------------------------------------
-C. Research Methods:
-
-1. A group of direct research participants will be recruited and provisioned Nym-friends accounts to conduct a series of activities and gather direct research for this study.
-
-participant agreement/ informed consent / etc 
-   - rights/obligations (one is to use the account to sign up for x stuff and to copy and send the policies they see and to b) report to the researchers what happened if anything including especially if they were suspended and to share any emails etc about that because it is exactly what we are studying.)
- start/end date
- stuff that happens
- stuff after that
-  who does what
-  
-
-2. * Direct outreach to gather relevant examples and field research.
-* (Possibly tools like "focus groups" or in theory a "public briefing" sort of specialend of active stidy (but before publishing results of research) point research weekly hangout or something.
-* Survey tools to further surface issues and options (
-     - Suspended Nym-Rights Initiative (intake example) http://nymrights.org/suspended/suspended-wall-of-fame/
-      - ISP and App Developers and others (use the Dublin conference in Oct w/WEF to poll people)  EG: Nick Merrill of   https://www.calyxinstitute.org/ 
-       - Other... (IDESG maybe?)
-       
-3. Recursive Approach to Using Research Cycles for Feedback and Experience in the field
-
-i) Start with Draft Site and Policy and Plan  and at start of Study Get Intiial Round of Feedback from Participants on relevant aspects (pose "intake" "day-one" questions to them)  Get feedback. 
-
-ii) Gather feedback from recognized experts. (such as Meredith)
-
-iii) Pose to participants same and new questions at end of study. 
-
-
-3. What further research did we discover is needed... 
-
+V. Action Items 
+:A. Start with Draft Site and Policy and Plan and at start of Study Get Intiial Round of Feedback from Participants on relevant aspects (pose "intake" "day-one" questions to them) Get feedback.
+:B. Gather feedback on this document from recognized experts on use in situations involving government, cryptography, law enforcement, personal privacy
+:C. Pose to participants same and new questions at end of study.
+:D. Document what further research we discovered is needed.
 
 --------------------------------------------
 Appendix 1. Research Plan:
@@ -246,3 +204,5 @@ Your feedback is solicited on content and also to please help fill out the list 
 
 Thanks,
  - Dazza"
+
+<references/>
